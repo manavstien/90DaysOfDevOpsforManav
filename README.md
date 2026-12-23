@@ -8,6 +8,27 @@ This repository is designed to help you **build real DevOps skills step by step 
 This is not a theory-heavy course.  
 This is a **discipline + execution challenge**.
 
+
+## 👨‍💻 My DevOps Journey
+
+Hi, I'm **Manav Sharma**, a Software Engineer exploring the world of DevOps and Cloud Computing.
+
+I'm participating in this 90-day challenge to strengthen my practical skills through consistent hands-on learning.
+
+### My Progress
+
+- 🐧 Linux fundamentals, administration, and troubleshooting
+- 🖥️ Bash scripting and shell automation
+- 🔀 Git, branching, merging, rebasing, and version control
+- 🐙 GitHub workflows, pull requests, and GitHub CLI
+- ☁️ AWS and cloud infrastructure fundamentals
+- 📝 Daily documentation and learning in public
+
+I document my exercises, commands, observations, and learnings throughout this journey.
+
+**GitHub Profile:** [manavstien](https://github.com/manavstien)
+
+
 ---
 
 ## 🎯 What is #90DaysOfDevOps?
