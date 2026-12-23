@@ -1,0 +1,6 @@
+===== NGINX ACCESS LOGS =====
+::1 - - [01/Dec/2026:17:32:45 +0000] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.5.0"
+157.49.117.226 - - [01/Dec/2026:17:52:33 +0000] "GET / HTTP/1.1" 200 409 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+157.49.117.226 - - [01/Dec/2026:17:52:33 +0000] "GET /favicon.ico HTTP/1.1" 404 134 "http://16.171.20.104/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+===== NGINX ERROR LOGS =====
+2026/12/01 17:19:45 [notice] 2189#2189: using inherited sockets from "5;6;"
